@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — Privacy Shield</title>
+  <meta name="theme-color" content="#070b14" />
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="stylesheet" href="site.css" />
+</head>
+<body>
+  <header class="nav"><div class="wrap">
+    <a class="brand" href="index.html"><img src="icon.png" alt="" width="34" height="34" />Privacy Shield</a>
+    <a class="btn small" href="index.html" style="margin-left:auto">← Back to home</a>
+  </div></header>
+  <main class="doc">
+<h1>Privacy Policy — Privacy Shield</h1>
+<p><em>Last updated: 27 November 2026 · Applies to version 0.1.4</em></p>
+<p><strong>Publisher:</strong> Xray 0xff | Kazdabi Nbark · <strong>Contact:</strong> <a href="mailto:xray.0xff@gmail.com">xray.0xff@gmail.com</a></p>
+<p>Privacy Shield is a browser extension that visually blurs or covers content on supported chat websites so that people near your screen cannot read it. This policy describes exactly what the extension does with data. It is written to match the code; if the two ever disagree, that is a bug and we will fix it.</p>
+<h2>Summary</h2>
+<ul>
+<li>Privacy Shield does <strong>not</strong> collect, transmit, sell or share any personal data.</li>
+<li>It does <strong>not</strong> copy or store your messages, contact names, photos or browsing history.</li>
+<li>It has <strong>no</strong> account, <strong>no</strong> analytics, <strong>no</strong> advertising and <strong>no</strong> server.</li>
+<li>Everything happens inside your browser on your computer.</li>
+</ul>
+<h2>What the extension stores</h2>
+<table>
+<thead>
+<tr>
+<th>Data</th>
+<th>Where</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Your settings (which content to hide, blur strength, cover colour, reveal method, profiles, per-site on/off)</td>
+<td><code>chrome.storage.local</code> on this computer</td>
+<td>So your choices persist</td>
+</tr>
+<tr>
+<td>Emergency-hide on/off and the time it was turned on</td>
+<td><code>chrome.storage.local</code> on this computer</td>
+<td>So emergency hide survives browser restarts</td>
+</tr>
+<tr>
+<td>If you set a settings-lock password: a random salt and a PBKDF2-SHA-256 hash of the password. <strong>Never the password itself.</strong></td>
+<td><code>chrome.storage.local</code> on this computer</td>
+<td>To check the password you type</td>
+</tr>
+<tr>
+<td>A temporary &quot;unlocked until&quot; time after you enter the password (10 minutes)</td>
+<td><code>chrome.storage.session</code> (memory only, cleared when the browser closes)</td>
+<td>So you do not re-enter the password for every change</td>
+</tr>
+</tbody></table>
+<p>Settings are not synced to your Google account. Uninstalling the extension deletes all of the above.</p>
+<h2>What the extension does on web pages</h2>
+<p>On the supported sites (web.whatsapp.com, web.telegram.org, www.instagram.com, www.facebook.com) the extension adds attributes and a stylesheet to the page so that selected elements are blurred or covered. To decide what to conceal it looks at the page&#39;s structure (element types, roles and class names), not at what your messages say.</p>
+<p>Two narrow exceptions, both in memory only and never stored or sent anywhere:</p>
+<ol>
+<li><strong>Re-concealing recycled elements.</strong> When you click to reveal an item, the extension keeps a short numeric fingerprint of that item&#39;s text in memory. If the website reuses the same element for different content, the fingerprint changes and the item is concealed again. The fingerprint is discarded when the item is concealed or the page closes.</li>
+<li><strong>Fail-safe detection.</strong> To decide whether a page has finished loading, the extension may count the elements on the page. It does not read their text.</li>
+</ol>
+<p>When the &quot;Notification previews&quot; option is on, notifications that a supported page creates while it is open are shown with the generic text &quot;New message&quot; instead of the sender and message. The original text is not stored.</p>
+<h2>Permissions and why they are needed</h2>
+<ul>
+<li><strong>storage</strong> — save your settings on this computer.</li>
+<li><strong>Access to web.whatsapp.com, web.telegram.org, www.instagram.com and www.facebook.com</strong> — apply concealment on those sites. The extension cannot see or change any other website.</li>
+</ul>
+<p>The extension does not request the tabs, history, cookies, notifications, scripting, or &quot;all websites&quot; permissions.</p>
+<h2>Network activity</h2>
+<p>None. The extension contains no code that sends network requests, loads remote scripts or contacts any server.</p>
+<h2>Children</h2>
+<p>The extension is not directed at children and collects no data from anyone.</p>
+<h2>Changes</h2>
+<p>If a future version changes how data is handled (for example an optional paid licence check), this policy will be updated before that version is published, and the change will be listed in the changelog and on the Chrome Web Store listing.</p>
+<h2>Contact</h2>
+<p>Questions, concerns or requests about this policy: <strong><a href="mailto:xray.0xff@gmail.com">xray.0xff@gmail.com</a></strong> (Xray 0xff | Kazdabi Nbark). We aim to reply within 5 working days.</p>
+<p>Privacy Shield is an independent project and is not affiliated with WhatsApp, Telegram, Instagram, Facebook or Meta.</p>
+
+  </main>
+  <footer><div class="wrap">
+    <a class="brand" href="index.html"><img src="icon.png" alt="" width="26" height="26" />Privacy Shield</a>
+    <span>© 2026 Xray 0xff | Kazdabi Nbark · <a href="mailto:xray.0xff@gmail.com">xray.0xff@gmail.com</a></span>
+  </div></footer>
+</body>
+</html>

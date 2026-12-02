@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Shield — Blur your chats on shared screens</title>
+  <meta name="description" content="A free Chrome extension that blurs messages, names, previews and photos on WhatsApp Web, Telegram, Instagram DMs and Facebook Messenger until you choose to read them. Nothing leaves your browser." />
+  <meta property="og:title" content="Privacy Shield — Blur your chats on shared screens" />
+  <meta property="og:description" content="Keep WhatsApp Web, Telegram, Instagram and Messenger private in libraries, offices and cafés. Hover to read. Free and local-only." />
+  <meta property="og:image" content="shot-whatsapp.png" />
+  <meta name="theme-color" content="#070b14" />
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="stylesheet" href="site.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="nav">
+    <div class="wrap">
+      <a class="brand" href="#top"><img src="icon.png" alt="" width="34" height="34" />Privacy Shield</a>
+      <nav class="nav-links" aria-label="Page sections">
+        <a href="#how">How it works</a>
+        <a href="#features">Features</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <!-- When the extension is published, replace href with your Chrome Web Store link. -->
+      <a class="btn small primary" href="#get">Get the extension</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="wrap">
+        <div>
+          <span class="eyebrow">Free Chrome extension · Beta</span>
+          <h1>Your chats stay <span class="glow">private</span> on shared screens.</h1>
+          <p class="lead">Privacy Shield blurs messages, names, previews and photos on WhatsApp Web, Telegram, Instagram and Messenger. Hover to read one. Everything else stays hidden.</p>
+          <div class="cta-row">
+            <a class="btn primary" href="#get">
+              <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg>
+              Add to Chrome — free
+            </a>
+            <a class="btn" href="#how">See how it works</a>
+          </div>
+          <ul class="trust" aria-label="Commitments">
+            <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>No account</li>
+            <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>No tracking or ads</li>
+            <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Nothing leaves your browser</li>
+          </ul>
+        </div>
+        <figure class="visual">
+          <div class="halo" aria-hidden="true"></div>
+          <img class="app" src="shot-whatsapp.png" width="1400" height="674" alt="WhatsApp Web with every chat name, preview, message and photo covered by Privacy Shield" />
+          <img class="popup" src="shot-popup.png" width="340" height="571" alt="The Privacy Shield popup showing protection on, style and reveal options, and emergency hide" />
+          <figcaption>Real screenshot: WhatsApp Web with Privacy Shield on (cover style).</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section id="how">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="kicker">How it works</span>
+          <h2>Private by default. Readable when you choose.</h2>
+          <p>No setup required — open your chats and they are already protected.</p>
+        </div>
+        <div class="steps">
+          <div class="step"><h3>Install</h3><p>Add Privacy Shield to Chrome and reload any open chat tab.</p></div>
+          <div class="step"><h3>Chats are hidden</h3><p>Names, previews, messages and media are blurred or covered — including new messages as they arrive.</p></div>
+          <div class="step"><h3>Reveal one item</h3><p>Hover, click or Tab to read a single message. Move away and it hides again.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="kicker">Features</span>
+          <h2>Built for libraries, offices and cafés</h2>
+          <p>Everything you need to keep conversations to yourself, nothing you don't.</p>
+        </div>
+        <div class="features">
+          <div class="feat"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12s3.5-6 9-6 9 6 9 6-3.5 6-9 6-9-6-9-6z"/><path d="m4 4 16 16"/></svg></span>
+            <h3>Choose what to hide</h3><p>Chat names, previews, messages, sender names, photos, videos, files, profile pictures and notification text.</p></div>
+          <div class="feat"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3l14 9-6 1.5L10 20z"/></svg></span>
+            <h3>Reveal on your terms</h3><p>Hover, click or keyboard focus. A revealing click never opens the chat by accident. <kbd>Esc</kbd> hides everything.</p></div>
+          <div class="feat"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z"/><path d="M12 9v4M12 16h.01"/></svg></span>
+            <h3>Emergency hide</h3><p><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>H</kbd> blurs the whole app and blocks clicks until you press it again.</p></div>
+          <div class="feat"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span>
+            <h3>Doesn't fail open</h3><p>If a site update means the page isn't recognised, the whole conversation area is blurred and you're told.</p></div>
+          <div class="feat"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4v16"/></svg></span>
+            <h3>Blur or solid cover</h3><p>Adjustable blur strength or a solid colour block, with a live preview in settings.</p></div>
+          <div class="feat"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span>
+            <h3>Profiles</h3><p>Public, Work, Study and Custom — switch your whole setup in one click. Optional settings password.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Showcase -->
+    <section>
+      <div class="wrap showcase">
+        <img src="shot-settings.png" width="1100" height="700" alt="Privacy Shield settings: appearance controls with a live preview of blurred chats" />
+        <div>
+          <span class="kicker">Settings</span>
+          <h2>Make it yours in seconds</h2>
+          <ul class="checks">
+            <li><b>Per-site control</b> — turn protection on or off for each site.</li>
+            <li><b>Live preview</b> — see exactly how blur or cover will look before you use it.</li>
+            <li><b>Saved instantly</b> — changes apply to every open tab right away.</li>
+            <li><b>Honest status</b> — the popup tells you how many items are protected on the page.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sites -->
+    <section id="sites">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="kicker">Works on</span>
+          <h2>Your favourite chat sites</h2>
+        </div>
+        <div class="sites">
+          <div class="site"><span class="badge" style="--c:#25d366">W</span><div>WhatsApp Web<small>web.whatsapp.com</small></div></div>
+          <div class="site"><span class="badge" style="--c:#2aabee">T</span><div>Telegram Web<small>web.telegram.org</small></div></div>
+          <div class="site"><span class="badge" style="--c:#e1306c">I</span><div>Instagram DMs<small>instagram.com/direct</small></div></div>
+          <div class="site"><span class="badge" style="--c:#7b61ff">M</span><div>Messenger<small>facebook.com/messages</small></div></div>
+        </div>
+        <p class="note">Beta: support for Telegram, Instagram and Messenger is still being checked on the live sites.</p>
+      </div>
+    </section>
+
+    <!-- Privacy & limits -->
+    <section id="privacy">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="kicker">Privacy</span>
+          <h2>Privacy you can check</h2>
+          <p>A privacy tool should be the last thing that sees your messages.</p>
+        </div>
+        <div class="duo">
+          <div class="panel ok">
+            <h3><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg>Our commitments</h3>
+            <ul>
+              <li>No account, no analytics, no ads, no server.</li>
+              <li>The extension makes no network requests.</li>
+              <li>Your messages, contacts and browsing history are never copied, stored or sent.</li>
+              <li>Only two permissions: storage for your settings, and access to the four chat sites.</li>
+            </ul>
+            <p style="margin:16px 0 0"><a href="privacy.html">Read the full privacy policy →</a></p>
+          </div>
+          <div class="panel warn">
+            <h3><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 20h20z"/><path d="M12 10v4M12 17h.01"/></svg>Honest limits</h3>
+            <ul>
+              <li>It's a visual shield, not encryption.</li>
+              <li>Screenshots and screen sharing capture whatever you reveal — use emergency hide first.</li>
+              <li>Notifications from the site's background worker or your operating system aren't covered.</li>
+              <li>Anyone using your unlocked computer can still reveal content.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <div class="wrap">
+        <div class="sec-head"><span class="kicker">FAQ</span><h2>Questions</h2></div>
+        <div class="faq">
+          <details><summary>Is it free?</summary><p>Yes. Every privacy feature on every supported site is free.</p></details>
+          <details><summary>Does it read or upload my messages?</summary><p>No. It only changes how page elements look on your screen. There is no code in the extension that sends data anywhere.</p></details>
+          <details><summary>Why does it need access to facebook.com?</summary><p>Meta moved Messenger on the web to facebook.com/messages in April 2026. Privacy Shield only acts on /messages pages.</p></details>
+          <details><summary>What happens when WhatsApp changes its website?</summary><p>If Privacy Shield can't recognise the page, it blurs the whole conversation area and the popup tells you, instead of silently showing your chats.</p></details>
+          <details><summary>Something was readable that should be hidden.</summary><p>Tell us which element (not what it said) at <a href="mailto:xray.0xff@gmail.com">xray.0xff@gmail.com</a>. Use emergency hide until a fix is out.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Get -->
+    <section id="get">
+      <div class="wrap">
+        <div class="band">
+          <img src="icon.png" alt="" width="64" height="64" />
+          <h2>Ready to keep your chats to yourself?</h2>
+          <p>Privacy Shield is coming to the Chrome Web Store. Want early access? Email us and we'll send you the beta link.</p>
+          <div class="cta-row" style="justify-content:center">
+            <!-- Replace with your Chrome Web Store link once published, and remove aria-disabled. -->
+            <a class="btn primary" href="#get" aria-disabled="true">Chrome Web Store — coming soon</a>
+            <a class="btn" href="mailto:xray.0xff@gmail.com?subject=Privacy%20Shield%20beta">Join the beta</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <a class="brand" href="#top"><img src="icon.png" alt="" width="26" height="26" />Privacy Shield</a>
+      <nav aria-label="Footer">
+        <a href="privacy.html">Privacy policy</a>
+        <a href="mailto:xray.0xff@gmail.com">Contact</a>
+      </nav>
+      <span>© 2026 Xray 0xff | Kazdabi Nbark · Not affiliated with WhatsApp, Telegram, Instagram, Facebook or Meta.</span>
+    </div>
+  </footer>
+</body>
+</html>
